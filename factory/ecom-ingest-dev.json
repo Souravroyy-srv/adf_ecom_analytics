@@ -1,0 +1,15 @@
+{
+	"name": "ecom-ingest-dev",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "uksouth",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "12083149-5d57-466d-9ba6-c1ad59bb32a8",
+		"tenantId": "e289b2ac-f207-4a9d-a91b-9ab1299cdd17"
+	}
+}
